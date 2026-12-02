@@ -18,7 +18,7 @@ ChurnLens is a customer churn prediction tool in which every prediction is expla
 | Name | Role |
 |---|---|
 | Yogesh Mondhe | Team Leader |
-| Khushi Wanjari | Team Member |
+
 
 ## Problem statement
 
